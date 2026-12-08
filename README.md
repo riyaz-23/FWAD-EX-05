@@ -30,6 +30,9 @@ Publish the website in Localhost.
 PROGRAM:
 
 OUTPUT:
+<img width="1911" height="1020" alt="output 1" src="https://github.com/user-attachments/assets/372ea928-3876-462f-96c4-8739e2980e51" />
+<img width="1913" height="966" alt="output 3" src="https://github.com/user-attachments/assets/eadbb52c-ee0d-48a9-af90-e26282ffc7c0" />
+<img width="1910" height="972" alt="output 2" src="https://github.com/user-attachments/assets/565a5f8c-2483-4aea-a983-04cbf1454005" />
 
 RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
